@@ -1,18 +1,20 @@
-# Vbyazilim Basichttpdebugger
+# Homebrew Tap for basichttpdebugger
 
-## How do I install these formulae?
+Basic HTTP server for debugging incoming HTTP requests.
 
-`brew install vbyazilim/basichttpdebugger/<formula>`
+## Installation
 
-Or `brew tap vbyazilim/basichttpdebugger` and then `brew install <formula>`.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "vbyazilim/basichttpdebugger"
-brew "<formula>"
+```bash
+brew tap vbyazilim/basichttpdebugger
+brew install basichttpdebugger
 ```
 
-## Documentation
+## Usage
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+```bash
+basichttpdebugger -h
+```
+
+## More Information
+
+https://github.com/vbyazilim/basichttpdebugger
