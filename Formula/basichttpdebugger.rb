@@ -6,9 +6,9 @@ class Basichttpdebugger < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/vbyazilim/homebrew-basichttpdebugger/releases/download/basichttpdebugger-0.6.2"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ff8ec501a6d8771d8421ea0920e1751b8699c40034ad18bf3cf534a3e6231735"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "465744160e92639ca58f43c1c974222a40baec6f57ecbfd40c855ec25ecae59a"
+    root_url "https://github.com/vbyazilim/homebrew-basichttpdebugger/releases/download/basichttpdebugger-0.7.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "7d1fa1c49b2fb04527498dbdce0ac3d0996290c2c468a4bc7d73040ada6bdec8"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "09127ea6425ba12f5bf556cf287f8426efaf7be9fb24ccc39187013e7bfd03df"
   end
 
   depends_on "go" => :build
