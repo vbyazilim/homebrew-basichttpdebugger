@@ -1,8 +1,8 @@
 class Basichttpdebugger < Formula
   desc "Basic https server for debug incoming http requests"
   homepage "https://github.com/vbyazilim/basichttpdebugger"
-  url "https://github.com/vbyazilim/basichttpdebugger/archive/refs/tags/v0.6.2.tar.gz"
-  sha256 "a39550562ed2f4d0d3a0d85e5a7f9924622e4ba5fcfa60dda6846681ae4d18c4"
+  url "https://github.com/vbyazilim/basichttpdebugger/archive/refs/tags/v0.7.0.tar.gz"
+  sha256 "0d71e041e9fa36c0d7d7274bcd7a582dabca57607f00c3e84471d2afbc6723ba"
   license "MIT"
 
   bottle do
